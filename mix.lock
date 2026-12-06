@@ -20,7 +20,7 @@
   "quagga_def": {:hex, :quagga_def, "0.11.0", "5dcdb6f5b402591e2ece93db0988a6ba86bf4ad9345a99d132504625d80ee3e8", [:mix], [], "hexpm", "4c5118cc079a9ad134335708e5b0a632bedeb03f9b323de5e07331ca902c50e1"},
   "ranch": {:hex, :ranch, "1.8.1", "208169e65292ac5d333d6cdbad49388c1ae198136e4697ae2f474697140f201c", [:make, :rebar3], [], "hexpm", "aed58910f4e21deea992a67bf51632b6d60114895eb03bb392bb733064594dd0"},
   "replayq": {:hex, :replayq, "0.3.12", "152b0a3603e87b3adbafe21ff77fccbde8b9dd0f43dafb9081d2d27f5b0fd8f4", [:rebar3], [], "hexpm", "d7581afb44ffed42a17d2182c13ebf3129cb75e861d5a5d8c93b84a90a10c742"},
-  "salsa20": {:hex, :salsa20, "1.0.4", "404cbea1fa8e68a41bcc834c0a2571ac175580fec01cc38cc70c0fb9ffc87e9b", [:mix], [], "hexpm", "745ddcd8cfa563ddb0fd61e7ce48d5146279a2cf7834e1da8441b369fdc58ac6"},
+  "salsa20": {:hex, :salsa20, "1.1.0", "a3a5d53f3cbd51d19243c12588daae63529e09163065f88ec12aed5738278a44", [:mix], [], "hexpm", "791e894e3a406893a3f79fb966c956f2541abdf4d24a0959c484f111d4233310"},
   "stlv": {:hex, :stlv, "1.0.2", "5816090dff65fde259db6c9a3c6557556eb821644b749184ac15a3b7855ffd6e", [:mix], [{:varu64, ">= 0.0.0", [hex: :varu64, repo: "hexpm", optional: false]}], "hexpm", "520691943c62c298581306968835131f84947a4aa7a8ca21ded4ce97a73f2162"},
   "varu64": {:hex, :varu64, "1.0.2", "4d83645703a9b84c27fef41a2b0618b985371ef51a0566c8ed1fca6d31e277c4", [:mix], [], "hexpm", "b74b3a8a405aac46fabf83f924146830e6260764b8c78c1c4921dfb85da44c03"},
   "yamfhash": {:hex, :yamfhash, "1.0.2", "2c39d6104f7ef9463aa0d375adb9298c13e335de7b6a2acf63e7b8d56b924b6a", [:mix], [{:stlv, ">= 0.0.0", [hex: :stlv, repo: "hexpm", optional: false]}], "hexpm", "79e1db4cdc6ad28e7d486f2e74dddf76dd460a53756c99845dc7758ec6883ee7"},
